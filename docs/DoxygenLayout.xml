@@ -1,17 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<doxygenlayout version="1.0">
+<doxygenlayout version="2.0">
     <navindex>
-        <tab
-            type="mainpage"
-            visible="yes"
-            title="Home"
-        />
-
-        <tab
-            type="topics"
-            visible="yes"
-            title="API Reference"
-        />
+        <tab type="mainpage" visible="yes" title="Home"/>
+        <tab type="topics" visible="yes" title="API Reference"/>
     </navindex>
 </doxygenlayout>
